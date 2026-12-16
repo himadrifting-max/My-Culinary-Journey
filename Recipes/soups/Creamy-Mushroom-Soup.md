@@ -32,7 +32,7 @@ A warm, creamy soup perfect for a chilly winter evening while playing a cosy gam
 - The mixture will develop a slightly Golden-Brown colour.
 
 ### Step 2 - Cooking the Mushrooms
-- Add the chopped mushrooms to the wok (wash the mushrooms very well; they contain a lot of dirt. Chop the stem up into small dice, and the mushroom head should be sliced down)
+- Add the chopped mushrooms to the wok (wash the mushrooms very well; they contain a lot of dirt. Chop the stem into small dice, and the mushroom head should be sliced down)
 - Stir and allow them to cook with the roux and the aromatics.
 - Add Water and let the mixture simmer.
 
@@ -51,5 +51,5 @@ A warm, creamy soup perfect for a chilly winter evening while playing a cosy gam
 
 ### Step 5 - Garnishing and Serving
 - Finish the plating with a Boiled Egg on top of it.
-
+- I also added green chillies for my liking.
   
