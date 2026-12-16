@@ -1,2 +1,2 @@
 # My-Culinary-Journey
-Its a personal recipe journal where I am Documenting the recipes, doing experiments, trying out new techniques, and will discuss about my failures and how I am gonna overcome them in the future
+It's a personal recipe journal where I document recipes, experiment, try new techniques, and discuss my failures and how I am gonna overcome them in the future. (I don't measure; I just use my feelings, just like how Uncle Roger does)
